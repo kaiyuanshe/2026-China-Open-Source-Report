@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 680" width="1340" height="680" role="img" aria-labelledby="title desc">
+<title id="title">2023—2026 美中欧 AI 政策演进</title>
+<desc id="desc">三条并行轨道，展示中国、欧盟、美国标志性的监管与政策事件，具体日期及文件性质已标注。</desc>
+<rect width="1340" height="680" rx="16" fill="#f8fafc"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#182c3c}.heading{font-size:34px;font-weight:700}.sub{font-size:18px;fill:#526476}.year{font-size:26px;font-weight:700}.row{font-size:26px;font-weight:700;fill:#fff}.date{font-size:17px;font-weight:700}.event{font-size:20px;font-weight:600}.note{font-size:17px;fill:#334e61}</style>
+<text x="40" y="52" class="heading" >2023—2026 美中欧 AI 政策演进</text>
+<text x="40" y="84" class="sub" >代表性政策节点｜区分生效法规、政策建议与治理框架</text>
+<text x="285" y="130" class="year" text-anchor="middle">2023</text>
+<text x="580" y="130" class="year" text-anchor="middle">2024</text>
+<text x="875" y="130" class="year" text-anchor="middle">2025</text>
+<text x="1170" y="130" class="year" text-anchor="middle">2026</text>
+<rect x="30" y="150" width="100" height="132" rx="10" fill="#256f68"/>
+<text x="80" y="225" class="row" text-anchor="middle">中国</text>
+<rect x="150" y="150" width="270" height="132" rx="10" fill="#e5f4f0" stroke="#256f68" stroke-opacity=".24"/>
+<text x="165" y="182" class="date" >08 月｜办法生效</text>
+<text x="165" y="216" class="event" >生成式 AI 服务管理</text>
+<text x="165" y="250" class="note" >重点为境内公众服务</text>
+<rect x="445" y="150" width="270" height="132" rx="10" fill="#eff2f5" stroke="#dbe3e9" stroke-opacity=".24"/>
+<text x="580" y="223" class="sub" text-anchor="middle">—</text>
+<rect x="740" y="150" width="270" height="132" rx="10" fill="#e5f4f0" stroke="#256f68" stroke-opacity=".24"/>
+<text x="755" y="182" class="date" >08 月｜政策意见</text>
+<text x="755" y="216" class="event" >“人工智能+”行动</text>
+<text x="755" y="250" class="note" >支持开源社区与资源开放</text>
+<rect x="1035" y="150" width="270" height="132" rx="10" fill="#e5f4f0" stroke="#256f68" stroke-opacity=".24"/>
+<text x="1050" y="182" class="date" >09 月｜治理框架</text>
+<text x="1050" y="216" class="event" >AI 安全治理框架 3.0</text>
+<text x="1050" y="250" class="note" >更新风险与治理措施</text>
+<rect x="30" y="300" width="100" height="132" rx="10" fill="#335a9d"/>
+<text x="80" y="375" class="row" text-anchor="middle">欧盟</text>
+<rect x="150" y="300" width="270" height="132" rx="10" fill="#eff2f5" stroke="#dbe3e9" stroke-opacity=".24"/>
+<text x="285" y="373" class="sub" text-anchor="middle">—</text>
+<rect x="445" y="300" width="270" height="132" rx="10" fill="#e7eefb" stroke="#335a9d" stroke-opacity=".24"/>
+<text x="460" y="332" class="date" >08 月｜法规生效</text>
+<text x="460" y="366" class="event" >《人工智能法案》</text>
+<text x="460" y="400" class="note" >按风险与模型能力监管</text>
+<rect x="740" y="300" width="270" height="132" rx="10" fill="#e7eefb" stroke="#335a9d" stroke-opacity=".24"/>
+<text x="755" y="332" class="date" >08 月｜义务开始适用</text>
+<text x="755" y="366" class="event" >通用 AI 模型（GPAI）</text>
+<text x="755" y="400" class="note" >有限开源豁免</text>
+<rect x="1035" y="300" width="270" height="132" rx="10" fill="#e7eefb" stroke="#335a9d" stroke-opacity=".24"/>
+<text x="1050" y="332" class="date" >07 月｜修正法规</text>
+<text x="1050" y="366" class="event" >AI 数字综合修正案</text>
+<text x="1050" y="400" class="note" >部分高风险规则延期</text>
+<rect x="30" y="450" width="100" height="132" rx="10" fill="#9b5430"/>
+<text x="80" y="525" class="row" text-anchor="middle">美国</text>
+<rect x="150" y="450" width="270" height="132" rx="10" fill="#faeee6" stroke="#9b5430" stroke-opacity=".24"/>
+<text x="165" y="482" class="date" >10 月｜行政令</text>
+<text x="165" y="516" class="event" >EO 14110</text>
+<text x="165" y="550" class="note" >强调安全与可信 AI</text>
+<rect x="445" y="450" width="270" height="132" rx="10" fill="#faeee6" stroke="#9b5430" stroke-opacity=".24"/>
+<text x="460" y="482" class="date" >09 月｜法案被否决</text>
+<text x="460" y="516" class="event" >加州 SB 1047</text>
+<text x="460" y="550" class="note" >前沿模型监管出现争议</text>
+<rect x="740" y="450" width="270" height="132" rx="10" fill="#faeee6" stroke="#9b5430" stroke-opacity=".24"/>
+<text x="755" y="482" class="date" >01 月｜EO 14110 撤销</text>
+<text x="755" y="516" class="note" >07 月｜联邦鼓励开源</text>
+<text x="755" y="550" class="note" >09 月｜加州 SB 53 签署</text>
+<rect x="1035" y="450" width="270" height="132" rx="10" fill="#faeee6" stroke="#9b5430" stroke-opacity=".24"/>
+<text x="1050" y="482" class="date" >03 月｜联邦立法建议</text>
+<text x="1050" y="516" class="event" >推动统一监管框架</text>
+<text x="1050" y="550" class="note" >09 月｜加州审计法案签署</text>
+<text x="40" y="635" class="sub" >注：空白表示本图未选取节点，不代表当地没有相关政策。</text>
+<text x="40" y="660" class="sub" >来源：国家网信办、国务院、欧盟法规与议会研究服务、美国白宫、加州州长办公室。文中附原始链接。</text>
+</svg>
