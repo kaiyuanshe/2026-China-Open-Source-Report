@@ -16,6 +16,7 @@
 
 ---
 
+
 图表补充来源：
 
 - 美国：[2023 年第 14110 号行政令及其于 2025 年被撤销的官方记录](https://www.govinfo.gov/content/pkg/CDOC-119hdoc28/html/CDOC-119hdoc28.htm)；[2024 年加州 SB 1047 否决书](https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf)；[2026 年加州签署 AI 独立评估与审计相关法案](https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/)。
