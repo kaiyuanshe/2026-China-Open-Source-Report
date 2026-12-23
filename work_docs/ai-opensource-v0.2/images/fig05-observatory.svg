@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="图5  ·  普惠智能与开放创新观察框架">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#536674"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="1200" height="820" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" rx="0" fill="#087F79"/>
+<text x="44" y="55" fill="#17324A" font-size="32" font-weight="700" text-anchor="start">图5  ·  普惠智能与开放创新观察框架</text>
+<text x="44" y="89" fill="#536674" font-size="17" font-weight="400" text-anchor="start">建议 v0.1｜以八项长期研究指标检验个人能否实际掌握智能，而非发布未经验证的国家排名</text>
+<rect x="44" y="126" width="1112" height="71" rx="12" fill="#17324A"/>
+<text x="600" y="169" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">核心问题：智能是否可负担、可自主，并能带来可持续的发展机会？</text>
+<rect x="44" y="225" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="44" y="225" width="269" height="7" rx="3" fill="#087F79"/>
+<text x="61" y="261" fill="#087F79" font-size="15" font-weight="700" text-anchor="start">成本</text>
+<text x="61" y="299" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">有效智能成本</text>
+<text x="61" y="333" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">每项成功任务总成本</text>
+<rect x="325" y="225" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="325" y="225" width="269" height="7" rx="3" fill="#087F79"/>
+<text x="342" y="261" fill="#087F79" font-size="15" font-weight="700" text-anchor="start">成本</text>
+<text x="342" y="299" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">智能负担率</text>
+<text x="342" y="333" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">固定服务篮子支出 / 收入</text>
+<rect x="606" y="225" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="606" y="225" width="269" height="7" rx="3" fill="#376B9E"/>
+<text x="623" y="261" fill="#376B9E" font-size="15" font-weight="700" text-anchor="start">基础</text>
+<text x="623" y="299" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">算力能源效率</text>
+<text x="623" y="333" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">同质量任务的总耗电量</text>
+<rect x="887" y="225" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="887" y="225" width="269" height="7" rx="3" fill="#376B9E"/>
+<text x="904" y="261" fill="#376B9E" font-size="15" font-weight="700" text-anchor="start">开放</text>
+<text x="904" y="299" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">开源 AI 采用率</text>
+<text x="904" y="333" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">生产场景采用及权利分类</text>
+<rect x="44" y="387" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="44" y="387" width="269" height="7" rx="3" fill="#376B9E"/>
+<text x="61" y="423" fill="#376B9E" font-size="15" font-weight="700" text-anchor="start">开放</text>
+<text x="61" y="461" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">个人智能自主性</text>
+<text x="61" y="495" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">迁移、替代和独立部署</text>
+<rect x="325" y="387" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="325" y="387" width="269" height="7" rx="3" fill="#D47832"/>
+<text x="342" y="423" fill="#D47832" font-size="15" font-weight="700" text-anchor="start">成效</text>
+<text x="342" y="461" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">OPC 经营成效</text>
+<text x="342" y="495" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">12/24个月存活、净收入</text>
+<rect x="606" y="387" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="606" y="387" width="269" height="7" rx="3" fill="#D47832"/>
+<text x="623" y="423" fill="#D47832" font-size="15" font-weight="700" text-anchor="start">成效</text>
+<text x="623" y="461" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">开放协作生产力</text>
+<text x="623" y="495" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">同任务的时间、质量、成本</text>
+<rect x="887" y="387" width="269" height="142" rx="12" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="887" y="387" width="269" height="7" rx="3" fill="#8F6D97"/>
+<text x="904" y="423" fill="#8F6D97" font-size="15" font-weight="700" text-anchor="start">国际</text>
+<text x="904" y="461" fill="#17324A" font-size="21" font-weight="700" text-anchor="start">全球南方智能普惠</text>
+<text x="904" y="495" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">本地语言、技能、部署能力</text>
+<text x="44" y="584" fill="#17324A" font-size="24" font-weight="700" text-anchor="start">开放协作机制</text>
+<rect x="44" y="606" width="269" height="102" rx="10" fill="#E7F0F2"/>
+<text x="178.5" y="644" fill="#087F79" font-size="22" font-weight="700" text-anchor="middle">提出指标</text>
+<text x="178.5" y="675" fill="#1E3445" font-size="16" font-weight="400" text-anchor="middle">年度报告倡议</text>
+<line x1="313" y1="657" x2="323" y2="657" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="325" y="606" width="269" height="102" rx="10" fill="#E7F0F2"/>
+<text x="459.5" y="644" fill="#087F79" font-size="22" font-weight="700" text-anchor="middle">开展研究</text>
+<text x="459.5" y="675" fill="#1E3445" font-size="16" font-weight="400" text-anchor="middle">政府、产业、高校、社区</text>
+<line x1="594" y1="657" x2="604" y2="657" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="606" y="606" width="269" height="102" rx="10" fill="#E7F0F2"/>
+<text x="740.5" y="644" fill="#087F79" font-size="22" font-weight="700" text-anchor="middle">开放成果</text>
+<text x="740.5" y="675" fill="#1E3445" font-size="16" font-weight="400" text-anchor="middle">方法、公开数据、证据</text>
+<line x1="875" y1="657" x2="885" y2="657" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="887" y="606" width="269" height="102" rx="10" fill="#E7F0F2"/>
+<text x="1021.5" y="644" fill="#087F79" font-size="22" font-weight="700" text-anchor="middle">逐年验证</text>
+<text x="1021.5" y="675" fill="#1E3445" font-size="16" font-weight="400" text-anchor="middle">比较、证伪、修正</text>
+<text x="44" y="752" fill="#087F79" font-size="20" font-weight="700" text-anchor="start">开源社：倡议、连接及传播；研究机构：自愿研究、独立验证。</text>
+<line x1="44" y1="771" x2="1156" y2="771" stroke="#DCE5EA" stroke-width="1"/>
+<text x="44" y="795" fill="#536674" font-size="15" font-weight="400" text-anchor="start">说明：所有指标均为建议，尚无统一口径；不承诺机构已参与，不采用未经验证的合成指数。</text>
+</svg>

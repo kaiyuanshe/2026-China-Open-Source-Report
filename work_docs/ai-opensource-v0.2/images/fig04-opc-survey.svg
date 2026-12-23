@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="图4  ·  中国 AI 原生 OPC 的收入与经营障碍">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#536674"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="1200" height="660" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" rx="0" fill="#087F79"/>
+<text x="44" y="55" fill="#17324A" font-size="32" font-weight="700" text-anchor="start">图4  ·  中国 AI 原生 OPC 的收入与经营障碍</text>
+<text x="44" y="89" fill="#536674" font-size="17" font-weight="400" text-anchor="start">《中国企业家》2026年8月专项调查：148份有效问卷，覆盖不同类型受访者</text>
+<text x="44" y="151" fill="#17324A" font-size="24" font-weight="700" text-anchor="start">愿意披露月收入的创业者及从业者</text>
+<rect x="44" y="181" width="266.88" height="102" rx="0" fill="#D47832"/>
+<text x="177.44" y="222" fill="#FFFFFF" font-size="32" font-weight="700" text-anchor="middle">24%</text>
+<text x="177.44" y="254" fill="#FFFFFF" font-size="18" font-weight="500" text-anchor="middle">零收入</text>
+<rect x="310.88" y="181" width="389.2" height="102" rx="0" fill="#E7AD55"/>
+<text x="505.48" y="222" fill="#17324A" font-size="32" font-weight="700" text-anchor="middle">35%</text>
+<text x="505.48" y="254" fill="#17324A" font-size="18" font-weight="500" text-anchor="middle">有收入但不足1万元</text>
+<rect x="700.0799999999999" y="181" width="455.92" height="102" rx="0" fill="#087F79"/>
+<text x="928.04" y="222" fill="#FFFFFF" font-size="32" font-weight="700" text-anchor="middle">41%</text>
+<text x="928.04" y="254" fill="#FFFFFF" font-size="18" font-weight="500" text-anchor="middle">1万至10万元</text>
+<text x="44" y="320" fill="#D47832" font-size="24" font-weight="700" text-anchor="start">59% 的收入未达到每月1万元</text>
+<text x="44" y="380" fill="#17324A" font-size="24" font-weight="700" text-anchor="start">经营障碍</text>
+<text x="44" y="436" fill="#1E3445" font-size="20" font-weight="400" text-anchor="start">有产品或服务，但尚无付费客户</text>
+<rect x="520" y="411" width="535" height="34" rx="4" fill="#DCE5EA"/>
+<rect x="520" y="411" width="214.0" height="34" rx="4" fill="#376B9E"/>
+<text x="746.0" y="436" fill="#17324A" font-size="20" font-weight="700" text-anchor="start">40%</text>
+<text x="44" y="499" fill="#1E3445" font-size="20" font-weight="400" text-anchor="start">认为获客与销售是最大困难</text>
+<rect x="520" y="474" width="535" height="34" rx="4" fill="#DCE5EA"/>
+<rect x="520" y="474" width="321.0" height="34" rx="4" fill="#376B9E"/>
+<text x="853.0" y="499" fill="#17324A" font-size="20" font-weight="700" text-anchor="start">60%</text>
+<rect x="44" y="554" width="1112" height="45" rx="8" fill="#E7F0F2"/>
+<text x="600" y="584" fill="#087F79" font-size="23" font-weight="700" text-anchor="middle">创业技术门槛下降  ≠  持续获客与盈利门槛下降</text>
+<line x1="44" y1="611" x2="1156" y2="611" stroke="#DCE5EA" stroke-width="1"/>
+<text x="44" y="635" fill="#536674" font-size="15" font-weight="400" text-anchor="start">样本非全国随机抽样；收入不等于利润，两项障碍按报道的对应受访群体统计。来源：[18]。</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-label="图3  ·  中美算力报价与可再生能源成本">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#536674"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="1200" height="840" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" rx="0" fill="#087F79"/>
+<text x="44" y="55" fill="#17324A" font-size="32" font-weight="700" text-anchor="start">图3  ·  中美算力报价与可再生能源成本</text>
+<text x="44" y="89" fill="#536674" font-size="17" font-weight="400" text-anchor="start">不同指标独立呈现｜左：2026年12月报价样本；右：2025年新建项目 LCOE</text>
+<rect x="36" y="120" width="604" height="620" rx="12" fill="#FFFFFF" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="662" y="120" width="502" height="620" rx="12" fill="#FFFFFF" stroke="#DCE5EA" stroke-width="1"/>
+<text x="58" y="157" fill="#17324A" font-size="24" font-weight="700" text-anchor="start">H100 80GB 租赁报价</text>
+<text x="58" y="185" fill="#536674" font-size="17" font-weight="400" text-anchor="start">人民币 / GPU 小时</text>
+<text x="684" y="157" fill="#17324A" font-size="24" font-weight="700" text-anchor="start">可再生能源发电成本</text>
+<text x="684" y="185" fill="#536674" font-size="17" font-weight="400" text-anchor="start">美元 / MWh（2025年币值）</text>
+<circle cx="65" cy="216" r="6" fill="#D47832"/>
+<text x="79" y="222" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">中国市场</text>
+<circle cx="186" cy="216" r="6" fill="#376B9E"/>
+<text x="200" y="222" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">美国服务商</text>
+<text x="58" y="280" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">成渝 · 按需</text>
+<rect x="265" y="257" width="76.368" height="30" rx="3" fill="#D47832"/>
+<text x="350.368" y="280" fill="#1E3445" font-size="17" font-weight="700" text-anchor="start">12.90</text>
+<text x="58" y="342" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">长三角 · 区域报价</text>
+<rect x="265" y="319" width="97.6208" height="30" rx="3" fill="#D47832"/>
+<text x="371.62080000000003" y="342" fill="#1E3445" font-size="17" font-weight="700" text-anchor="start">16.49</text>
+<text x="58" y="404" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">共绩 · 按量</text>
+<rect x="265" y="381" width="133.2" height="30" rx="3" fill="#D47832"/>
+<text x="407.2" y="404" fill="#1E3445" font-size="17" font-weight="700" text-anchor="start">22.50</text>
+<text x="58" y="466" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">Runpod · SXM</text>
+<rect x="265" y="443" width="174.22560000000001" height="30" rx="3" fill="#376B9E"/>
+<text x="448.2256" y="466" fill="#1E3445" font-size="17" font-weight="700" text-anchor="start">29.43</text>
+<text x="58" y="528" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">Lambda · SXM</text>
+<rect x="265" y="505" width="194.0576" height="30" rx="3" fill="#376B9E"/>
+<text x="468.0576" y="528" fill="#1E3445" font-size="17" font-weight="700" text-anchor="start">32.78</text>
+<text x="58" y="590" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">AWS 弗吉尼亚 · 8卡</text>
+<rect x="265" y="567" width="273.0304" height="30" rx="3" fill="#376B9E"/>
+<text x="547.0304" y="590" fill="#1E3445" font-size="17" font-weight="700" text-anchor="start">46.12</text>
+<line x1="265.0" y1="625" x2="265.0" y2="631" stroke="#DCE5EA" stroke-width="1"/>
+<text x="265.0" y="650" fill="#536674" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<line x1="324.2" y1="625" x2="324.2" y2="631" stroke="#DCE5EA" stroke-width="1"/>
+<text x="324.2" y="650" fill="#536674" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<line x1="383.4" y1="625" x2="383.4" y2="631" stroke="#DCE5EA" stroke-width="1"/>
+<text x="383.4" y="650" fill="#536674" font-size="13" font-weight="400" text-anchor="middle">20</text>
+<line x1="442.6" y1="625" x2="442.6" y2="631" stroke="#DCE5EA" stroke-width="1"/>
+<text x="442.6" y="650" fill="#536674" font-size="13" font-weight="400" text-anchor="middle">30</text>
+<line x1="501.8" y1="625" x2="501.8" y2="631" stroke="#DCE5EA" stroke-width="1"/>
+<text x="501.8" y="650" fill="#536674" font-size="13" font-weight="400" text-anchor="middle">40</text>
+<line x1="561.0" y1="625" x2="561.0" y2="631" stroke="#DCE5EA" stroke-width="1"/>
+<text x="561.0" y="650" fill="#536674" font-size="13" font-weight="400" text-anchor="middle">50</text>
+<line x1="265" y1="625" x2="561" y2="625" stroke="#DCE5EA" stroke-width="1"/>
+<text x="58" y="691" fill="#536674" font-size="15" font-weight="400" text-anchor="start">公开报价，租期及服务条件有差异；</text>
+<text x="58" y="714" fill="#536674" font-size="15" font-weight="400" text-anchor="start">美国服务商价格不一定限定美国境内。</text>
+<circle cx="692" cy="216" r="6" fill="#D47832"/>
+<text x="706" y="222" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">中国</text>
+<circle cx="786" cy="216" r="6" fill="#376B9E"/>
+<text x="800" y="222" fill="#1E3445" font-size="15" font-weight="400" text-anchor="start">美国</text>
+<text x="684" y="258" fill="#17324A" font-size="20" font-weight="700" text-anchor="start">太阳能光伏</text>
+<text x="684" y="302" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">中国</text>
+<rect x="746" y="278" width="168.68571428571425" height="30" rx="3" fill="#D47832"/>
+<text x="923.6857142857143" y="302" fill="#1E3445" font-size="18" font-weight="700" text-anchor="start">36</text>
+<text x="684" y="348" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">美国</text>
+<rect x="746" y="324" width="290.5142857142857" height="30" rx="3" fill="#376B9E"/>
+<text x="1045.5142857142857" y="348" fill="#1E3445" font-size="18" font-weight="700" text-anchor="start">62</text>
+<text x="684" y="403" fill="#087F79" font-size="18" font-weight="700" text-anchor="start">中国低约 42%</text>
+<text x="684" y="460" fill="#17324A" font-size="20" font-weight="700" text-anchor="start">陆上风电</text>
+<text x="684" y="504" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">中国</text>
+<rect x="746" y="480" width="126.51428571428572" height="30" rx="3" fill="#D47832"/>
+<text x="881.5142857142857" y="504" fill="#1E3445" font-size="18" font-weight="700" text-anchor="start">27</text>
+<text x="684" y="550" fill="#1E3445" font-size="17" font-weight="400" text-anchor="start">美国</text>
+<rect x="746" y="526" width="187.42857142857142" height="30" rx="3" fill="#376B9E"/>
+<text x="942.4285714285714" y="550" fill="#1E3445" font-size="18" font-weight="700" text-anchor="start">40</text>
+<text x="684" y="605" fill="#087F79" font-size="18" font-weight="700" text-anchor="start">中国低约 33%</text>
+<text x="684" y="691" fill="#536674" font-size="15" font-weight="400" text-anchor="start">平准化度电成本，不是数据中心电价。</text>
+<text x="684" y="714" fill="#536674" font-size="15" font-weight="400" text-anchor="start">统计对象为2025年新增项目。</text>
+<line x1="44" y1="767" x2="1156" y2="767" stroke="#DCE5EA" stroke-width="1"/>
+<text x="44" y="791" fill="#536674" font-size="15" font-weight="400" text-anchor="start">来源：Mysteel、SMM、共绩、Runpod、Lambda、DAP/AWS；IRENA 2026年报告图S3。</text>
+<text x="44" y="815" fill="#536674" font-size="15" font-weight="400" text-anchor="start">汇率：美联储 FRED 2026-12-18（1美元=6.703元）。详见正文参考资料[12][13]。</text>
+</svg>

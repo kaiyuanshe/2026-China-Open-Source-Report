@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710" role="img" aria-label="图1  ·  AI 控制权：三种力量如何相互作用">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#536674"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="1200" height="710" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" rx="0" fill="#087F79"/>
+<text x="44" y="55" fill="#17324A" font-size="32" font-weight="700" text-anchor="start">图1  ·  AI 控制权：三种力量如何相互作用</text>
+<text x="44" y="89" fill="#536674" font-size="17" font-weight="400" text-anchor="start">分析示意 | 国家、市场与个人不是三个必然对立的阵营</text>
+<rect x="44" y="140" width="336" height="155" rx="14" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="44" y="140" width="336" height="8" rx="3" fill="#087F79"/>
+<text x="212" y="183" fill="#087F79" font-size="25" font-weight="700" text-anchor="middle">国家与公共部门</text>
+<text x="212" y="222" fill="#1E3445" font-size="19" font-weight="400" text-anchor="middle">公共财政、政策与监管</text>
+<text x="212" y="253" fill="#1E3445" font-size="19" font-weight="400" text-anchor="middle">安全、公共服务和基础设施</text>
+<rect x="432" y="140" width="336" height="155" rx="14" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="432" y="140" width="336" height="8" rx="3" fill="#376B9E"/>
+<text x="600" y="183" fill="#376B9E" font-size="25" font-weight="700" text-anchor="middle">企业与市场</text>
+<text x="600" y="222" fill="#1E3445" font-size="19" font-weight="400" text-anchor="middle">资本、技术与组织能力</text>
+<text x="600" y="253" fill="#1E3445" font-size="19" font-weight="400" text-anchor="middle">研发、分发和商业服务</text>
+<rect x="820" y="140" width="336" height="155" rx="14" fill="#F1F6F8" stroke="#DCE5EA" stroke-width="1"/>
+<rect x="820" y="140" width="336" height="8" rx="3" fill="#D47832"/>
+<text x="988" y="183" fill="#D47832" font-size="25" font-weight="700" text-anchor="middle">个人与自治社区</text>
+<text x="988" y="222" fill="#1E3445" font-size="19" font-weight="400" text-anchor="middle">个人技能、知识与协作</text>
+<text x="988" y="253" fill="#1E3445" font-size="19" font-weight="400" text-anchor="middle">自主生产、共享和参与</text>
+<line x1="212" y1="295" x2="212" y2="349" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="212" y1="414" x2="212" y2="466" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="600" y1="295" x2="600" y2="349" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="600" y1="414" x2="600" y2="466" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="988" y1="295" x2="988" y2="349" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="988" y1="414" x2="988" y2="466" stroke="#536674" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="44" y="350" width="1112" height="64" rx="12" fill="#E7F0F2"/>
+<text x="600" y="388" fill="#17324A" font-size="24" font-weight="700" text-anchor="middle">公共规则、市场交易及开放协作：互补、制约、竞争与合作</text>
+<rect x="44" y="468" width="1112" height="108" rx="14" fill="#17324A"/>
+<text x="600" y="508" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">共同的智能基础设施</text>
+<text x="600" y="545" fill="#D9E9F0" font-size="22" font-weight="400" text-anchor="middle">能源与芯片  ·  算力  ·  模型与数据  ·  分发、工具及应用</text>
+<text x="600" y="619" fill="#087F79" font-size="22" font-weight="700" text-anchor="middle">研究焦点：个人能否以可负担的成本取得智能，并保留自主选择权？</text>
+<line x1="44" y1="661" x2="1156" y2="661" stroke="#DCE5EA" stroke-width="1"/>
+<text x="44" y="685" fill="#536674" font-size="15" font-weight="400" text-anchor="start">说明：作者分析框架，非国家间实际权力分布或定量因果图。</text>
+</svg>
